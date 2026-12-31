@@ -1,10 +1,7 @@
 module test-call-led
 
-go 1.24.1
+go 1.27.5
 
-require go.bug.st/serial v1.6.4
+require go.bug.st/serial v1.8.0
 
-require (
-	github.com/creack/goselect v0.1.2 // indirect
-	golang.org/x/sys v0.19.0 // indirect
-)
+require golang.org/x/sys v0.51.0 // indirect
